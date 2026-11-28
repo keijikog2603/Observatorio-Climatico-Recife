@@ -154,8 +154,6 @@ Os resultados possuem finalidade histórica, informativa e educativa. Não const
 
 ## Documentação
 
-## Documentação
-
 A documentação do projeto está organizada em duas pastas:
 
 - **`escopo/`**: reúne os relatórios finais das atividades acadêmicas, apresentando o desenvolvimento e os resultados do projeto.
