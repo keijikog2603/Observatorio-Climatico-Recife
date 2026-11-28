@@ -154,12 +154,11 @@ Os resultados possuem finalidade histórica, informativa e educativa. Não const
 
 ## Documentação
 
-A pasta `escopo/` reúne os documentos acadêmicos relacionados ao planejamento e à documentação do projeto, incluindo o relatório final, o dicionário de dados e os materiais visuais da solução.
+## Documentação
 
-O relatório apresenta o processo de coleta, tratamento, armazenamento, análise e interpretação dos resultados.
+A documentação do projeto está organizada em duas pastas:
 
-## Reprodutibilidade
+- **`escopo/`**: reúne os relatórios finais das atividades acadêmicas, apresentando o desenvolvimento e os resultados do projeto.
+- **`planejamento_solução_dados/`**: reúne os documentos de planejamento e desenho técnico da solução, incluindo o dicionário de dados, o modelo lógico, o wireframe e o fluxograma.
 
-O projeto disponibiliza os scripts, as consultas SQL, as dependências e os arquivos de dados utilizados na análise.
-
-Para reproduzir o processamento, instale as dependências e execute os programas na ordem indicada nesta documentação.
+O relatório final apresenta o processo de coleta, tratamento, armazenamento, análise e interpretação dos dados meteorológicos de Recife–PE.
